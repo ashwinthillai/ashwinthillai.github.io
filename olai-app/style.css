@@ -1,0 +1,64 @@
+/* Olai's public pages. Colors and title font follow the app: oat paper in light, very dark purple in dark. */
+@font-face { font-family: "Familjen Grotesk"; src: url(assets/familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root { --paper: #F8F4EC; --ink: #2E2720; --quiet: #655A4E; --pill: #E9E0D0; --link: #6B3A78; --night: #1B0C30; }
+@media (prefers-color-scheme: dark) { :root { --paper: #17111F; --ink: #EAE5F1; --quiet: #A99FBA; --pill: #2C2239; --link: #D9B8E4; --night: #221039; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2 { text-wrap: balance; }
+h1, h2, h3, .brand, .button, .next, .guides a { font-family: "Familjen Grotesk", -apple-system, system-ui, sans-serif; font-weight: 700; }
+h1 { font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.4rem; line-height: 1.25; margin: 2.5rem 0 0.5rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.25rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+main { max-width: 42rem; margin: 0 auto; padding: 0 1.5rem; }
+main.wide { max-width: 64rem; }
+p { margin: 0.75rem 0; }
+li { margin: 0.4rem 0; }
+ul, ol { padding-left: 1.4rem; }
+.lead { font-size: 1.2rem; }
+.note { background: var(--pill); border-radius: 18px; padding: 0.9rem 1.2rem; }
+
+.top { max-width: 64rem; margin: 0 auto; padding: 0.75rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; font-size: 1.3rem; color: var(--ink); text-decoration: none; }
+.brand img { border-radius: 8px; }
+.top nav { display: flex; flex-wrap: wrap; margin: 0 -0.7rem; }
+.top nav a { color: var(--quiet); text-decoration: none; font-size: 0.95rem; padding: 0.5rem 0.7rem; border-radius: 99px; }
+.top nav a:hover { color: var(--ink); }
+.top nav a[aria-current] { color: var(--ink); background: var(--pill); }
+
+.hero { background: var(--night); color: #F3EAF7; }
+.hero > div { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; display: grid; grid-template-columns: 20rem 1fr; gap: 3rem; align-items: center; }
+.hero img { width: 100%; height: auto; border-radius: 22.5%; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 0 0 1rem; }
+.hero p { font-size: 1.2rem; margin: 0; max-width: 30rem; }
+.hero .act { margin-top: 1.75rem; }
+.button { display: inline-block; background: #FFD98A; color: #241036; text-decoration: none; padding: 0.7rem 1.5rem; border-radius: 99px; font-size: 1.1rem; }
+
+.split { display: grid; grid-template-columns: 1fr 18rem; gap: 4rem; align-items: start; }
+.guides { list-style: none; padding: 0; }
+.guides li { margin: 1rem 0; }
+.guides a { font-size: 1.15rem; }
+.guides span { display: block; color: var(--quiet); }
+
+figure { margin: 2rem 0; text-align: center; }
+figure img { width: 18rem; max-width: 100%; height: auto; border-radius: 28px; box-shadow: 0 4px 24px rgba(30, 12, 50, 0.18); }
+figcaption { color: var(--quiet); font-size: 0.9rem; margin-top: 0.75rem; }
+@media (prefers-color-scheme: dark) { figure img { box-shadow: 0 0 0 1px var(--pill); } }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 1rem 0.55rem 0; }
+thead th { color: var(--quiet); font-weight: 400; font-size: 0.95rem; }
+tbody th { width: 6rem; }
+.next { margin: 3rem 0 0; font-size: 1.2rem; }
+
+footer { max-width: 64rem; margin: 4rem auto 0; padding: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; color: var(--quiet); font-size: 0.9rem; }
+footer a { color: var(--quiet); }
+
+@media (max-width: 48rem) {
+  body { font-size: 17px; }
+  .top nav { margin: 0 -0.5rem; }
+  .top nav a { font-size: 0.88rem; padding: 0.5rem 0.5rem; }
+  .hero > div { grid-template-columns: 1fr; gap: 1.75rem; padding: 2rem 1.5rem 2.5rem; }
+  .hero img { width: 11rem; }
+  .split { grid-template-columns: 1fr; gap: 0; }
+}
