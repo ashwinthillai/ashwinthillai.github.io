@@ -4,8 +4,15 @@
   <link href="https://ashwint.com/writing/"/>
   <link rel="self" href="https://ashwint.com/writing/feed.xml"/>
   <id>https://ashwint.com/writing/</id>
-  <updated>2026-12-29T12:00:00Z</updated>
+  <updated>2026-12-30T12:00:00Z</updated>
   <author><name>Ashwin Thillai</name></author>
+  <entry>
+    <title>Finding a North Star</title>
+    <link href="https://ashwint.com/writing/north-star/"/>
+    <id>https://ashwint.com/writing/north-star/</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary>Most of us live by rules we never chose. This is how I found mine, and what I wrote in their place.</summary>
+  </entry>
   <entry>
     <title>buff 3.0: one thing at a time</title>
     <link href="https://ashwint.com/writing/buff-3/"/>
